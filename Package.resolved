@@ -1,0 +1,15 @@
+{
+  "originHash" : "322aab09b9850b968a6b41bbcd5059f16bf97c8400edbdf681420d6fe30f9771",
+  "pins" : [
+    {
+      "identity" : "msgkit-private",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/mtbalen/MsgKit-Private",
+      "state" : {
+        "revision" : "b690282218e1c7c89e6635ea25e9b89f4e208aec",
+        "version" : "0.4.0"
+      }
+    }
+  ],
+  "version" : 3
+}
