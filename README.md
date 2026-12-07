@@ -1,6 +1,6 @@
 # LegacyOfficeKit
 
-LegacyOfficeKit extracts indexable text from binary Excel 97–2003 `.xls` and PowerPoint 97–2003 `.ppt` files. It is a Swift 6.1 package for macOS 13 and iOS 16 or later. The package uses the shared `CfbKit` library product from the private MsgKit repository, pinned to 0.4.0.
+LegacyOfficeKit extracts indexable text from binary Excel 97–2003 `.xls` and PowerPoint 97–2003 `.ppt` files. It is a Swift 6.1 package for macOS 13 and iOS 16 or later. The package uses the shared `CfbKit` library product from the public CfbKit repository, pinned to 0.1.0.
 
 ```swift
 import Foundation

@@ -5,9 +5,9 @@ let package = Package(
     name: "LegacyOfficeKit",
     platforms: [.macOS(.v13), .iOS(.v16)],
     products: [.library(name: "LegacyOfficeKit", targets: ["LegacyOfficeKit"])],
-    dependencies: [.package(url: "https://github.com/mtbalen/MsgKit-Private", exact: "0.4.0")],
+    dependencies: [.package(url: "https://github.com/mtbalen/CfbKit", exact: "0.1.0")],
     targets: [
-        .target(name: "LegacyOfficeKit", dependencies: [.product(name: "CfbKit", package: "MsgKit-Private")]),
+        .target(name: "LegacyOfficeKit", dependencies: [.product(name: "CfbKit", package: "CfbKit")]),
         .testTarget(name: "LegacyOfficeKitTests", dependencies: ["LegacyOfficeKit"]),
     ]
 )
